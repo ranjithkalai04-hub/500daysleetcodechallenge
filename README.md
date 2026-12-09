@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0031-next-permutation) |
 | [0039-combination-sum](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0053-maximum-subarray) |
@@ -298,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0040-combination-sum-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0301-remove-invalid-parentheses) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Greedy
