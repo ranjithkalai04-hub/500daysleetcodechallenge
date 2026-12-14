@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0242-valid-anagram) |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0141-linked-list-cycle) |
 | [0151-reverse-words-in-a-string](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0151-reverse-words-in-a-string) |
+| [0202-happy-number](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0977-squares-of-a-sorted-array) |
@@ -456,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0202-happy-number) |
 ## Recursion
 |  |
 | ------- |
