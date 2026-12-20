@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0485-max-consecutive-ones) |
 | [0605-can-place-flowers](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0605-can-place-flowers) |
+| [0674-longest-continuous-increasing-subsequence](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0682-baseball-game](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0682-baseball-game) |
 | [0835-image-overlap](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0877-stone-game) |
