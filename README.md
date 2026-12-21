@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0094-binary-tree-inorder-traversal) |
 | [0200-number-of-islands](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0226-invert-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/3310-remove-methods-from-project) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0200-number-of-islands) |
+| [0226-invert-binary-tree](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0301-remove-invalid-parentheses) |
 | [1254-number-of-closed-islands](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/1254-number-of-closed-islands) |
 | [3310-remove-methods-from-project](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/3310-remove-methods-from-project) |
@@ -540,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0226-invert-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -547,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0094-binary-tree-inorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/0226-invert-binary-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ranjithkalai04-hub/500daysleetcodechallenge/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Combinatorics
